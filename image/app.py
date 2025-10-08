@@ -29,7 +29,7 @@ def load_model(model_id, device, dtype):
         if current_model is None:
             current_model = StableDiffusionPipeline.from_pretrained(
                 model_id,
-                dtype=dtype,
+                torch_dtype=dtype,
                 use_safetensors=True
             ).to(device)
             
